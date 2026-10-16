@@ -1,0 +1,16 @@
+C:\Users\ADMIN\source\repos\btap1\btap1\bin\Debug\net10.0-windows\btap1.exe
+C:\Users\ADMIN\source\repos\btap1\btap1\bin\Debug\net10.0-windows\btap1.deps.json
+C:\Users\ADMIN\source\repos\btap1\btap1\bin\Debug\net10.0-windows\btap1.runtimeconfig.json
+C:\Users\ADMIN\source\repos\btap1\btap1\bin\Debug\net10.0-windows\btap1.dll
+C:\Users\ADMIN\source\repos\btap1\btap1\bin\Debug\net10.0-windows\btap1.pdb
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\btap1.Form1.resources
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\btap1.csproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\btap1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\btap1.AssemblyInfoInputs.cache
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\btap1.AssemblyInfo.cs
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\btap1.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\btap1.dll
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\refint\btap1.dll
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\btap1.pdb
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\btap1.genruntimeconfig.cache
+C:\Users\ADMIN\source\repos\btap1\btap1\obj\Debug\net10.0-windows\ref\btap1.dll
