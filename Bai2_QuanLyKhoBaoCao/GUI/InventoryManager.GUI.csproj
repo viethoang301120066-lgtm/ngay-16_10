@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>InventoryManager.GUI</RootNamespace>
+    <AssemblyName>InventoryManager.GUI</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BUS\InventoryManager.BUS.csproj" />
+    <ProjectReference Include="..\DTO\InventoryManager.DTO.csproj" />
+  </ItemGroup>
+
+</Project>

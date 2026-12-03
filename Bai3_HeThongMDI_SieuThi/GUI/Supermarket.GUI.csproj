@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Supermarket.GUI</RootNamespace>
+    <AssemblyName>Supermarket.GUI</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BUS\Supermarket.BUS.csproj" />
+    <ProjectReference Include="..\DTO\Supermarket.DTO.csproj" />
+  </ItemGroup>
+
+</Project>
